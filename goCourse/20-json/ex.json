@@ -1,0 +1,9 @@
+{
+  "nome": "abc",
+  "idade": 42,
+  "cursos": [
+    {
+      "nome": "Engenharia"
+    }
+  ]
+}
